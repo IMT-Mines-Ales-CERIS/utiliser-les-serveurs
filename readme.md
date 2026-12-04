@@ -173,7 +173,7 @@ ssh -L 5901:localhost:5901 -F config.txt container -t 5901:5901
 
 ```bash
 sudo apt update
-sudo apt install -y xfce4 xfce4-goodies tightvncserver
+sudo apt install -y xfce4 xfce4-goodies dbus-x11 tightvncserver
 ```
 
 * Ajouter les lignes suivantes au sein du fichier `~/.vnc/xstartup`. Vous pouvez utiliser la commande `nano ~/.vnc/xstartup`.
